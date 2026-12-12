@@ -23,9 +23,9 @@ probabilidad frecuencial · matemáticas actuariales de vida · reservas Chain L
 
 | # | Proyecto | Tema actuarial | Repositorio |
 |---|---|---|---|
-| 1 | Análisis de siniestros y probabilidades en una aseguradora | Frecuencia, severidad, probabilidades | [actuarial-siniestros-probabilidades-sql](https://github.com/TU-USUARIO/actuarial-siniestros-probabilidades-sql) |
-| 2 | Tabla de mortalidad y primas de seguros de vida | Funciones de conmutación, primas netas, reservas de vida | [actuarial-mortalidad-primas-vida-sql](https://github.com/TU-USUARIO/actuarial-mortalidad-primas-vida-sql) |
-| 3 | Reservas de siniestros con Chain Ladder | Triángulos de desarrollo, reserva, siniestralidad | [actuarial-reservas-chain-ladder-sql](https://github.com/TU-USUARIO/actuarial-reservas-chain-ladder-sql) |
+| 1 | Análisis de siniestros y probabilidades en una aseguradora | Frecuencia, severidad, probabilidades | [actuarial-siniestros-probabilidades-sql](https://github.com/patricioguido2/-siniestros-probabilidades-sql) |
+| 2 | Tabla de mortalidad y primas de seguros de vida | Funciones de conmutación, primas netas, reservas de vida | [actuarial-mortalidad-primas-vida-sql](https://github.com/patricioguido2/mortalidad-primas-vida-sql) |
+| 3 | Reservas de siniestros con Chain Ladder | Triángulos de desarrollo, reserva, siniestralidad | [actuarial-reservas-chain-ladder-sql](https://github.com/patricioguido2/reservas-chain-ladder-sql) |
 
 Cada repositorio incluye un README con instrucciones de ejecución, un documento teórico
 (porqué, para qué y cómo), los scripts SQL y los datos utilizados.
