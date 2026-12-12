@@ -25,7 +25,7 @@ probabilidad frecuencial · matemáticas actuariales de vida · reservas Chain L
 |---|---|---|---|
 | 1 | Análisis de siniestros y probabilidades en una aseguradora | Frecuencia, severidad, probabilidades | [siniestros-probabilidades](https://github.com/patricioguido2-source/siniestros-probabilidades) |
 | 2 | Tabla de mortalidad y primas de seguros de vida | Funciones de conmutación, primas netas, reservas de vida | [mortalidad-primas-vida](https://github.com/patricioguido2-source/mortalidad-primas-vida) |
-| 3 | Reservas de siniestros con Chain Ladder | Triángulos de desarrollo, reserva, siniestralidad | [reservas-chain-ladder](https://github.com/patricioguido2/reservas-chain-ladder) |
+| 3 | Reservas de siniestros con Chain Ladder | Triángulos de desarrollo, reserva, siniestralidad | [reservas-chain-ladder](https://github.com/patricioguido2-source/reservas-chain-ladder) |
 
 Cada repositorio incluye un README con instrucciones de ejecución, un documento teórico
 (porqué, para qué y cómo), los scripts SQL y los datos utilizados.
